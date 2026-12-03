@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTION | Fashion Store</title>
+    <link rel="stylesheet" href="Capstone.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">FUTION%</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p>NEW COLLECTION 2026</p>
+            <h2>FASHION IS<br>YOUR IDENTITY.</h2>
+            <p>Discover your style with FUTION%</p>
+            <a href="#products" class="shop-btn">SHOP NOW</a>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2>OUR COLLECTION</h2>
+        <p class="subtitle">Find your FUSE style</p>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://spykar.com/cdn/shop/files/MKTFT2BF153White_2.jpg?v=1790766381&width=2048" alt="White T-shirt">
+                <h3>Classic White T-Shirt</h3>
+                <p>₹255</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://www.mydesignation.com/cdn/shop/files/lava-hoodie-hoodie-mydesignation-2443644.jpg?v=1764389591" alt="Hoodie">
+                <h3>Premium Hoodie</h3>
+                <p>₹999</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://sparkyjeans.in/cdn/shop/files/CasualBlueDenimJeansLook.png?v=1793788431&width=2048" alt="Jeans">
+                <h3>Blue rewar Jeans</h3>
+                <p>₹1499</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500" alt="Fashion outfit">
+                <h3>Casual Fashion Wear</h3>
+                <p>₹999</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>ABOUT FUTION%</h2>
+        <p>
+            FUTION is a clothing brand made for people who love fashion.
+            We bring you stylish, comfortable and affordable clothing.
+            Our goal is to make everyone feel confident in their own style.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>CONTACT US</h2>
+        <p>Email: fustionfashion@fuse.com</p>
+        <p>Instagram: @futionfashions</p>
+    </section>
+
+    <footer>
+        <p>© 2026 FUTION%. All Rights Reserved.</p>
+        <p>Wear Your Style. Define Your Future.</p>
+    </footer>
+
+</body>
+</html>
